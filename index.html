@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" href="../">
+    <title>What's For Dinner</title>
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg bg-white fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <i class="fa-solid fa-utensils"></i>
+      <div class="navbar-text">
+        <h1 class="fw-bolder fs-5 text-black">What's For Dinner</h1>
+        <p class="opacity-75 fs-6 mb-0">Your daily meal inspiration</p>
+      </div>
+    </a>    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+      <ul class="navbar-nav mb-2 mb-lg-0 d-flex align-items-center gap-3">
+        <li class="nav-item">
+          <i class="fa-solid fa-bookmark fa-xl"></i>
+        </li>
+        <li class="nav-item">
+          <i class="fa-solid fa-clock-rotate-left fa-xl"></i>
+        </li>
+        <li class="nav-item">
+          <i class="fa-solid fa-gear fa-xl"></i>
+        </li>
+        <li class="nav-item">
+          <img src="./img/avatar-4.jpg" alt="" class="rounded-circle" style="width:40px; height:40px;">
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+<section class="recipe-section" id="recipe">
+  <div class="container mt-5 pt-4">
+    <div class="row bg-white recipe-wrapper ">
+
+  <div class="col-lg-4  col-12 recipe-image p-0 position-relative">
+    <img src="./img/photo-1574071318508-1cdbab80d002.jpg" alt="Margherita Pizza">
+    <div class="img-rate">
+      <i class="fa-solid fa-star text-warning"></i>
+      <span class="fw-bolder">4.3</span>
+      <span class="opacity-50">(512 reviews)</span>
+    </div>
+    <div class="row reciep-detailes">
+      <div class="col-12 col-lg-4 text-center">
+        <i class="fa-solid fa-clock d-block m-auto"></i>
+        <span class="opacity-75 d-block m-auto">PrepTime</span>
+        <span class="fw-bolder d-block">90 min</span>
+      </div>
+      <div class="col-12 col-lg-4 text-center">
+        <i class="fa-solid fa-fire-burner d-block m-auto text-danger"></i>
+        <span class="opacity-75 d-block mb-1">CookTime</span>
+        <span class="fw-bolder d-block">12 min</span>
+      </div>
+      <div class="col-12 col-lg-4 text-center">
+        <i class="fa-solid fa-users d-block m-auto text-primary"></i>
+        <span class="opacity-75 d-block mb-1">Servings</span>
+        <span class="fw-bolder d-block">2 people</span>
+      </div>
+    </div>
+  </div>
+  <div class="col-12 col-lg-8 recipe-content px-4">
+    <div class="content-scroll">
+
+      <div class="header d-flex gap-2 mt-3 flex-wrap">
+        <span class="text-success">Intermediate</span>
+        <span class="text-primary">Italian</span>
+      </div>
+      <div class="d-flex justify-content-between flex-wrap">
+        <div>
+          <h2 class="mt-2">Margherita Pizza</h2>
+          <p class="lead">Classic Italian pizza with fresh mozzarella and basil</p>
+        </div>
+        <div class="header-icon d-flex gap-2">
+          <i class="fa-solid fa-bookmark fa-xl"></i>
+          <i class="fa-solid fa-share-nodes fa-xl"></i>
+        </div>
+      </div>
+      <ul class="nav nav-tabs" id="underlineTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="home-tab2" data-bs-toggle="tab" data-bs-target="#home2" type="button" role="tab">
+            <i class="fa-solid fa-list-check"></i> Ingredients
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="profile-tab2" data-bs-toggle="tab" data-bs-target="#profile2" type="button" role="tab">
+            <i class="fa-solid fa-book-open"></i> Instructions
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="contact-tab2" data-bs-toggle="tab" data-bs-target="#contact2" type="button" role="tab">
+            <i class="fa-solid fa-chart-pie"></i> Nutrition
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="chef-tips-tab2" data-bs-toggle="tab" data-bs-target="#chef-tips" type="button" role="tab">
+            <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="underlineTabsContent">
+        <div class="tab-pane fade show active" id="home2" role="tabpanel">
+          <div class="p-3 mt-4 bg-second rounded-3">
+            <ul class="list-unstyled ingredients">
+              <li><span>1</span> 300g pizza dough</li>
+              <li><span>2</span> 200g crushed tomatoes</li>
+              <li><span>3</span> 250g fresh mozzarella</li>
+              <li><span>4</span> Fresh basil leaves</li>
+              <li><span>5</span> 2 tablespoons olive oil</li>
+              <li><span>6</span> 2 cloves garlic, minced</li>
+              <li><span>7</span> Salt and pepper to taste</li>
+              <li><span>8</span> Parmesan cheese for topping</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tab-pane fade" id="profile2" role="tabpanel">
+          <div class="scroll-section">
+            <ul class="list-unstyled instruction mt-4 p-2">
+              <li><span>1</span> Let pizza dough come to room temperature and rest for 1 hour.</li>
+              <li><span>2</span> Preheat oven to maximum temperature (usually 250°C/480°F).</li>
+              <li><span>3</span> Mix crushed tomatoes with olive oil, garlic, salt, and pepper for the sauce.</li>
+              <li><span>4</span> Roll out dough on a floured surface to desired thickness.</li>
+              <li><span>5</span> Spread tomato sauce, add torn mozzarella pieces, and drizzle with olive oil.</li>
+              <li><span>6</span> Bake until crust is golden and cheese melts.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tab-pane fade" id="contact2" role="tabpanel">
+          <div class="container nutrition">
+            <div class="row mb-3 mt-4">
+              <div class="col-md-6">
+                <div class="d-flex justify-content-between bg-light rounded-4 p-3">
+                  <span class="d-flex justify-content-center align-items-center gap-2"><i class="fa-solid fa-fire"></i> Calories</span>
+                  <span class="fw-bold fs-5">580 kcal</span>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="d-flex justify-content-between bg-light rounded-4 p-3">
+                  <span class="d-flex justify-content-center align-items-center gap-2"><i class="fa-solid fa-dumbbell"></i> Protein</span>
+                  <span class="fw-bold fs-5">32 g</span>
+                </div>
+              </div>
+            </div>
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <div class="d-flex justify-content-between bg-light rounded-4 p-3">
+                  <span class="d-flex justify-content-center align-items-center gap-2"><i class="fa-solid fa-wheat-awn"></i> Carbohydrates</span>
+                  <span class="fw-bold fs-5">90 g</span>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="d-flex justify-content-between bg-light rounded-4 p-3">
+                  <span class="d-flex justify-content-center align-items-center gap-2"><i class="fa-solid fa-droplet"></i> Fat</span>
+                  <span class="fw-bold fs-5">28 g</span>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-6">
+                <div class="d-flex justify-content-between bg-light rounded-4 p-3">
+                  <span class="d-flex justify-content-center align-items-center gap-2"><i class="fa-solid fa-seedling"></i> Fiber</span>
+                  <span class="fw-bold fs-5">4 g</span>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="d-flex justify-content-between bg-light rounded-4 p-3">
+                  <span class="d-flex justify-content-center align-items-center gap-2"><i class="fa-solid fa-cube"></i> Sodium</span>
+                  <span class="fw-bold fs-5">720 mg</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-pane fade" id="chef-tips" role="tabpanel">
+          <ul class="list-unstyled chef-tips mt-2">
+            <li><i class="fa-solid fa-circle-check me-1"></i> Use a pizza stone for crispier crust</li>
+            <li><i class="fa-solid fa-circle-check me-1"></i> Don't overload with toppings - less is more</li>
+            <li><i class="fa-solid fa-circle-check me-1"></i> Add basil after baking to keep it fresh</li>
+            <li><i class="fa-solid fa-circle-check me-1"></i> Let dough rest properly for best texture</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="w-75 opacity-25 m-auto">
+      <button type="button" class="mt-3 btn btn-recipe mb-3">
+        <i class="fa-solid fa-rotate"></i> Try Another Recipe
+      </button>
+
+    </div>
+  </div>
+
+</div>
+```
+
+  </div>
+</section>
+
+
+ 
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="./index.js"></script> 
+</body>
+</html>
+
+
+
+
+
+
